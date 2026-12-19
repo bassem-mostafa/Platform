@@ -171,6 +171,8 @@ extern "C"
     // #### Public Method(s) #######################################################
     // #############################################################################
 
+    // TODO Add error hooks
+
     /**
      *  @brief Initialize platform kernel/modules/services
      *
